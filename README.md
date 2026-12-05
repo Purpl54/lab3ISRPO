@@ -33,4 +33,4 @@ A simple Visual Studio Code extension for C++ programming.
 
 ## Author
 
-Created as part of Lab Work #3.
+Kushnarev Alexsander M113. Created as part of Lab Work #3.
